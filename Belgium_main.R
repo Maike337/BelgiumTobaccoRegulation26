@@ -133,7 +133,7 @@ ggplot(des.df, aes(x = year, y = value)) +
 
 # 4. Econometric model: black market development -------------------------------
 
-# Create panel object (required for lags in feols)
+# Create panel object (required for lags in robustness checks)
 df.pnl <- fixest::panel(d_nb, panel.id = ~ Country + year )
 
 # 4.1 Main specifications (Table 1)
