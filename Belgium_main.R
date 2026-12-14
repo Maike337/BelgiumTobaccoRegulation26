@@ -11,8 +11,6 @@
 #
 # Required data (folder "data/"):
 #   belgium.csv            Tobacco tax revenue for Belgium, Source: FOD Financiën
-#   WAP_adj.csv            Weighted average prices (WAP) by country and year, Source European Commission
-#                          IMPORTANT NOTICE: Data for GB 2021-2025 from ONS (brit statist office), regarding switzerland: data taken from the swiss statistical office
 #   dnb.RDS                Country panel (CC, WAP, market size, etc.); this
 #                          dataset includes
 #                          - CC (share of illicit cigarette consumption), Source: KPMG Reports
