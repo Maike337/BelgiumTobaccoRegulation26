@@ -10,7 +10,9 @@
 #   Robustness: domestic/foreign prices separately, lags 1 and 3, Wald test
 #
 # Required data (folder "data/"):
-#   belgium.csv            Tobacco tax revenue for Belgium, Source: FOD Financiën
+#   belgium.csv            Tobacco tax revenue for Belgium, Source:
+                            #https://www.nbb.be/doc/dq/e/dq3/seb.pdf p.129 for 2013-2022
+                            #https://www.pmi.com/markets/belgium/fr/media-et-actualites/une-politique-d-accise-sur-le-tabac-desastreuse-le-nombre-de-fumeurs-ne-diminue-pas-et-le-deficit-budgetaire-atteint-700-millions-d-euros for 2023 und 24 (the previous values match the official ones)
 #   dnb.RDS                Country panel (CC, WAP, market size, etc.); this
 #                          dataset includes
 #                          - CC (share of illicit cigarette consumption), Source: KPMG Reports
